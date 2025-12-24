@@ -1,0 +1,299 @@
+/* Custom Color Palette - Peach/Coral Theme for Light Mode */
+
+/* Primary Colors */
+:root {
+    --peach-lightest: rgb(254, 234, 201);
+    --peach-light: rgb(255, 205, 201);
+    --coral-medium: rgb(253, 172, 172);
+    --coral-dark: rgb(253, 121, 121);
+}
+
+/* Buttons - Primary */
+.btn-primary,
+.bg-indigo-600:not(.dark *),
+.bg-indigo-500:not(.dark *) {
+    background-color: var(--coral-dark) !important;
+}
+
+.btn-primary:hover,
+.hover\:bg-indigo-700:hover:not(.dark *),
+.hover\:bg-indigo-600:hover:not(.dark *) {
+    background-color: var(--coral-medium) !important;
+}
+
+/* Buttons - Secondary/Outline */
+.text-indigo-600:not(.dark *) {
+    color: var(--coral-dark) !important;
+}
+
+.text-indigo-700:not(.dark *) {
+    color: rgb(240, 100, 100) !important;
+}
+
+.hover\:text-indigo-600:hover:not(.dark *),
+.hover\:text-indigo-700:hover:not(.dark *) {
+    color: var(--coral-medium) !important;
+}
+
+/* Borders */
+.border-indigo-600:not(.dark *),
+.border-indigo-500:not(.dark *) {
+    border-color: var(--coral-dark) !important;
+}
+
+.hover\:border-indigo-700:hover:not(.dark *) {
+    border-color: var(--coral-medium) !important;
+}
+
+/* Backgrounds */
+.bg-indigo-50:not(.dark *) {
+    background-color: var(--peach-lightest) !important;
+}
+
+.bg-indigo-100:not(.dark *) {
+    background-color: var(--peach-light) !important;
+}
+
+.bg-indigo-200:not(.dark *) {
+    background-color: var(--coral-medium) !important;
+    background-color: rgba(253, 172, 172, 0.5) !important;
+}
+
+/* Table Headers */
+.bg-gray-50:not(.dark *) thead,
+thead.bg-gray-50:not(.dark *) {
+    background-color: var(--peach-light) !important;
+}
+
+/* Badges */
+.bg-green-100:not(.dark *) {
+    background-color: rgba(254, 234, 201, 0.8) !important;
+}
+
+.text-green-800:not(.dark *) {
+    color: var(--coral-dark) !important;
+}
+
+/* Links */
+a.text-indigo-600:not(.dark *) {
+    color: var(--coral-dark) !important;
+}
+
+a.hover\:text-indigo-700:hover:not(.dark *) {
+    color: var(--coral-medium) !important;
+}
+
+/* Focus States */
+.focus\:ring-indigo-500:focus:not(.dark *) {
+    --tw-ring-color: var(--coral-dark) !important;
+}
+
+.focus\:border-indigo-500:focus:not(.dark *) {
+    border-color: var(--coral-dark) !important;
+}
+
+/* Form Inputs - Checked States */
+input[type="checkbox"]:checked:not(.dark *),
+input[type="radio"]:checked:not(.dark *) {
+    background-color: var(--coral-dark) !important;
+    border-color: var(--coral-dark) !important;
+}
+
+/* Progress Bars */
+.bg-indigo-600:not(.dark *) .progress-bar {
+    background-color: var(--coral-dark) !important;
+}
+
+/* Alerts/Notifications */
+.bg-blue-50:not(.dark *) {
+    background-color: var(--peach-lightest) !important;
+}
+
+.text-blue-800:not(.dark *) {
+    color: var(--coral-dark) !important;
+}
+
+/* Cards with Indigo Accents */
+.border-l-4.border-indigo-500:not(.dark *) {
+    border-left-color: var(--coral-dark) !important;
+}
+
+/* Pagination */
+.bg-indigo-50:not(.dark *) .pagination {
+    background-color: var(--peach-light) !important;
+}
+
+/* Tabs Active State */
+.border-indigo-500:not(.dark *),
+.border-indigo-400:not(.dark *) {
+    border-color: var(--coral-dark) !important;
+}
+
+/* Dropdown Active */
+.bg-indigo-100:not(.dark *) .dropdown-item:hover {
+    background-color: var(--peach-light) !important;
+}
+
+/* Custom Classes for Consistency */
+.bg-coral-dark {
+    background-color: var(--coral-dark) !important;
+}
+
+.bg-coral-medium {
+    background-color: var(--coral-medium) !important;
+}
+
+.bg-peach-light {
+    background-color: var(--peach-light) !important;
+}
+
+.bg-peach-lightest {
+    background-color: var(--peach-lightest) !important;
+}
+
+.text-coral-dark {
+    color: var(--coral-dark) !important;
+}
+
+.border-coral-dark {
+    border-color: var(--coral-dark) !important;
+}
+
+/* Hover Effects */
+.hover\:bg-coral-medium:hover {
+    background-color: var(--coral-medium) !important;
+}
+
+.hover\:bg-coral-dark:hover {
+    background-color: var(--coral-dark) !important;
+}
+
+/* ===== IMPROVED INPUT FIELD VISIBILITY ===== */
+
+/* Make all input fields more visible with clear borders */
+input[type="text"]:not(.dark *),
+input[type="email"]:not(.dark *),
+input[type="password"]:not(.dark *),
+input[type="number"]:not(.dark *),
+input[type="tel"]:not(.dark *),
+input[type="url"]:not(.dark *),
+input[type="date"]:not(.dark *),
+input[type="time"]:not(.dark *),
+select:not(.dark *),
+textarea:not(.dark *) {
+    border: 1.5px solid #d1d5db !important;
+    padding: 0.625rem 0.75rem !important;
+    min-height: 42px !important;
+    background-color: #ffffff !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Hover state for better UX */
+input[type="text"]:hover:not(.dark *),
+input[type="email"]:hover:not(.dark *),
+input[type="password"]:hover:not(.dark *),
+input[type="number"]:hover:not(.dark *),
+input[type="tel"]:hover:not(.dark *),
+input[type="url"]:hover:not(.dark *),
+input[type="date"]:hover:not(.dark *),
+input[type="time"]:hover:not(.dark *),
+select:hover:not(.dark *),
+textarea:hover:not(.dark *) {
+    border-color: #9ca3af !important;
+}
+
+/* Focus state with coral accent */
+input[type="text"]:focus:not(.dark *),
+input[type="email"]:focus:not(.dark *),
+input[type="password"]:focus:not(.dark *),
+input[type="number"]:focus:not(.dark *),
+input[type="tel"]:focus:not(.dark *),
+input[type="url"]:focus:not(.dark *),
+input[type="date"]:focus:not(.dark *),
+input[type="time"]:focus:not(.dark *),
+select:focus:not(.dark *),
+textarea:focus:not(.dark *) {
+    border-color: var(--coral-dark) !important;
+    box-shadow: 0 0 0 3px rgba(253, 121, 121, 0.1) !important;
+    outline: none !important;
+}
+
+/* Textarea specific sizing */
+textarea:not(.dark *) {
+    min-height: 100px !important;
+}
+
+/* Select dropdown - hide default arrow and show custom gray arrow */
+select:not(.dark *) {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e") !important;
+    background-position: right 0.5rem center !important;
+    background-repeat: no-repeat !important;
+    background-size: 1.5em 1.5em !important;
+    padding-right: 2.5rem !important;
+}
+
+/* Dark mode select - also hide default arrow */
+.dark select {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%239ca3af' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e") !important;
+    background-position: right 0.5rem center !important;
+    background-repeat: no-repeat !important;
+    background-size: 1.5em 1.5em !important;
+    padding-right: 2.5rem !important;
+}
+
+/* Dark mode input fields */
+.dark input[type="text"],
+.dark input[type="email"],
+.dark input[type="password"],
+.dark input[type="number"],
+.dark input[type="tel"],
+.dark input[type="url"],
+.dark input[type="date"],
+.dark input[type="time"],
+.dark select,
+.dark textarea {
+    border: 1.5px solid #4b5563 !important;
+    padding: 0.625rem 0.75rem !important;
+    min-height: 42px !important;
+    background-color: #1f2937 !important;
+    color: #f9fafb !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Dark mode select - ensure padding for arrow */
+.dark select {
+    padding-right: 2.5rem !important;
+}
+
+/* Dark mode textarea */
+.dark textarea {
+    min-height: 100px !important;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+    border-color: rgb(129, 140, 248) !important;
+    box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.1) !important;
+}
+
+/* Disabled fields */
+input:disabled,
+select:disabled,
+textarea:disabled {
+    background-color: #f3f4f6 !important;
+    cursor: not-allowed !important;
+    opacity: 0.6 !important;
+}
+
+.dark input:disabled,
+.dark select:disabled,
+.dark textarea:disabled {
+    background-color: #374151 !important;
+}
