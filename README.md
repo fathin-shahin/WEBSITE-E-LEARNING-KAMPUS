@@ -128,4 +128,5 @@ Proyek UAS Pengembangan Aplikasi Web - UNTAG Surabaya 2025
 
 ## Lisensi
 
-Proyek ini dibuat untuk keperluan akademik.
+Proyek ini dibuat only Fathin sang PDD.
+
