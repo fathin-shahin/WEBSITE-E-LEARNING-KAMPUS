@@ -202,6 +202,7 @@ class MahasiswaController extends Controller
             $userData = [
                 'name' => $request->name,
                 'email' => $request->email,
+                'username' => $request->nim,
             ];
 
             if ($request->filled('password')) {
